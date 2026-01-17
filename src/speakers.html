@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ponentes de las Jornadas de Cocina Tradicional">
+    <link rel="icon" type="image/png" href="./assets/images/logo.png">
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss">
+    <title>Ponentes - Jornadas de Cocina Tradicional</title>
+  </head>
+  <body class="bg-light font-sans">
+    <include src="views/header.html"></include>
+
+    <main class="container mx-auto px-4 py-12 max-w-screen-xl">
+      <h1 class="text-4xl md:text-5xl font-bold text-center mb-4 text-dark">Ponentes</h1>
+      <p class="text-lg text-center text-gray mb-12 max-w-3xl mx-auto">Conoce a los mejores chefs del país que compartirán sus conocimientos en cocina tradicional</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <include src="views/speaker-card-1.html"></include>
+        <include src="views/speaker-card-2.html"></include>
+        <include src="views/speaker-card-3.html"></include>
+        <include src="views/speaker-card-4.html"></include>
+        <include src="views/speaker-card-5.html"></include>
+        <include src="views/speaker-card-6.html"></include>
+      </div>
+    </main>
+
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>

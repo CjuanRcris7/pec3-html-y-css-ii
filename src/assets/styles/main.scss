@@ -3,8 +3,8 @@
  * Do not include SCSS code in this file.
  */
 
- /**
- * Import dependencies
+/**
+ * Import dependencies (@use rules must come FIRST)
  */
 @use "dependencies";
 
@@ -12,8 +12,16 @@
  * Import layouts
  * It's a best practice to use a different partial for each page
  */
+@use "layouts/home";
+@use "layouts/events";
+@use "layouts/article";
+@use "layouts/components";
 
- @use "layouts/home";
+/**
+ * Import Tailwind CSS and other dependencies (@import rules come AFTER @use)
+ */
+@import "tailwind.css";
+@import "../../../node_modules/@fortawesome/fontawesome-free/css/all.css";
 
 /**
  * Do NOT include anything else in this file!

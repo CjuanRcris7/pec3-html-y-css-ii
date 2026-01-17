@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cooking Contest 2024</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #f6f7f8;
+      --bg-card: #ffffff;
+      --text-main: #1f2933;
+      --text-muted: #6b7280;
+      --accent: #d97706;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .nav a.active {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 3rem auto;
+      padding: 0 2rem;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 3rem;
+    }
+
+    section h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card .author {
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    aside {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+    }
+
+    aside h3 {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    aside ul {
+      list-style: none;
+      margin-bottom: 2rem;
+    }
+
+    aside li {
+      margin-bottom: 0.5rem;
+      color: var(--text-muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: #fff;
+      margin-top: 4rem;
+    }
+
+    footer .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+      display: flex;
+      justify-content: space-between;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="nav">
+      <strong>Cooking contest</strong>
+      <ul>
+        <li><a href="index.html">← Volver al inicio</a></li>
+        <li><a href="#" class="active">Recipes</a></li>
+        <li><a href="#">Contestants</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>The recipes</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Cajun seafood pasta</h3>
+          <div class="author">John Cooper</div>
+          <p>This Cajun seafood pasta recipe is a hot one, but delicious!</p>
+        </article>
+
+        <article class="card">
+          <h3>Cedar planked salmon</h3>
+          <div class="author">Marta Alonso</div>
+          <p>Salmon reaches its full potential when it's grilled on top of a cedar plank.</p>
+        </article>
+
+        <article class="card">
+          <h3>Poulet au vinaigre</h3>
+          <div class="author">Mary Ann Stones</div>
+          <p>Irresistible chicken, cooked with vinegar.</p>
+        </article>
+      </div>
+    </section>
+
+    <aside>
+      <h3>Contest editions</h3>
+      <ul>
+        <li>2024</li>
+        <li>2023</li>
+        <li>2022</li>
+      </ul>
+
+      <h3>Contestants</h3>
+      <ul>
+        <li>John Cooper</li>
+        <li>Marta Alonso</li>
+        <li>Mary Ann Stones</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <span>Cooking contest 2024 edition</span>
+      <span>Recipes · Contestants</span>
+    </div>
+  </footer>
+
+</body>
+</html>

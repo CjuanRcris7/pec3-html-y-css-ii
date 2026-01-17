@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Eventos especiales de las Jornadas de Cocina Tradicional">
+    <link rel="icon" type="image/png" href="./assets/images/logo.png">
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss">
+    <title>Eventos - Jornadas de Cocina Tradicional</title>
+  </head>
+  <body class="bg-light font-sans">
+    <include src="views/header.html"></include>
+
+    <main class="container mx-auto px-4 py-12 max-w-screen-xl">
+      <h1 class="text-4xl md:text-5xl font-bold text-center mb-4 text-dark">Eventos Especiales</h1>
+      <p class="text-lg text-center text-gray mb-12 max-w-3xl mx-auto">Participa en nuestros eventos exclusivos diseñados para celebrar la cocina tradicional</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <include src="views/event-card-1.html"></include>
+        <include src="views/event-card-2.html"></include>
+        <include src="views/event-card-3.html"></include>
+        <include src="views/event-card-4.html"></include>
+        <include src="views/event-card-5.html"></include>
+        <include src="views/event-card-6.html"></include>
+      </div>
+
+      <div class="mt-16 max-w-4xl mx-auto">
+        <div class="bg-white rounded-lg shadow-lg p-8 text-center">
+          <h3 class="text-2xl font-bold mb-4 text-dark">¿Quieres asistir a todos los eventos?</h3>
+          <p class="text-gray mb-6">Consigue el pase completo y ahorra más de un 30%</p>
+          <button class="btn-large btn-primary">Comprar Pase Completo - 180€</button>
+        </div>
+      </div>
+    </main>
+
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>

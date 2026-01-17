@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Programa de las Jornadas de Cocina Tradicional">
+    <link rel="icon" type="image/png" href="./assets/images/logo.png">
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss">
+    <title>Programa - Jornadas de Cocina Tradicional</title>
+  </head>
+  <body class="bg-light font-sans">
+    <include src="views/header.html"></include>
+
+    <main class="container mx-auto px-4 py-12 max-w-4xl">
+      <include src="views/article-header.html"></include>
+      <include src="views/article-intro.html"></include>
+
+      <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+        <section class="mb-8">
+          <p class="text-gray leading-relaxed mb-6">La cocina tradicional no es solo una cuestión de ingredientes y recetas; es memoria, identidad y cultura. Cada plato cuenta una historia, cada técnica guarda un secreto transmitido de generación en generación. En estas jornadas exploraremos cómo estas tradiciones culinarias han evolucionado a lo largo del tiempo, adaptándose a nuevos contextos sin perder su esencia.</p>
+
+          <p class="text-gray leading-relaxed mb-6">Los participantes tendrán la oportunidad de asistir a demostraciones en vivo, talleres prácticos y charlas magistrales. Desde la elaboración del pan artesanal hasta la preparación de guisos regionales, cada actividad está diseñada para sumergir a los asistentes en el fascinante mundo de la gastronomía tradicional española.</p>
+
+          <blockquote class="border-l-4 border-primary bg-light p-6 my-8 italic text-lg text-dark">
+            La cocina tradicional es el vínculo más fuerte que tenemos con nuestros antepasados. A través de ella, podemos viajar en el tiempo y conectar con nuestras raíces más profundas.
+          </blockquote>
+
+          <img src="./assets/images/article-image-1.jpg" alt="Taller de cocina tradicional" class="w-full rounded-lg shadow-md my-8">
+
+          <p class="text-gray leading-relaxed mb-6">El programa incluye actividades para todos los niveles de experiencia. Tanto si eres un profesional de la gastronomía como si simplemente disfrutas cocinando en casa, encontrarás sesiones adaptadas a tus intereses y conocimientos. La diversidad de enfoques y especialidades garantiza que cada participante pueda diseñar su propia experiencia.</p>
+        </section>
+
+        <section class="mb-8">
+          <h2 class="text-3xl font-bold mb-6 text-dark">Actividades destacadas</h2>
+
+          <ol class="list-decimal list-inside space-y-4 text-gray">
+            <li class="leading-relaxed">
+              <strong class="text-dark">Masterclass de Cocido Tradicional:</strong> Aprende los secretos del auténtico cocido madrileño con el Chef Pedro Martínez. Descubre cómo seleccionar los mejores ingredientes y dominar los tiempos de cocción para lograr el equilibrio perfecto de sabores.
+            </li>
+            <li class="leading-relaxed">
+              <strong class="text-dark">Taller de Repostería Ancestral:</strong> La Chef Carmen López revelará las técnicas tradicionales para elaborar dulces típicos de diferentes regiones de España. Desde los pestiños andaluces hasta las filloas gallegas, un recorrido dulce por nuestra geografía.
+            </li>
+            <li class="leading-relaxed">
+              <strong class="text-dark">Conservas y Escabeches:</strong> Isabel Fernández enseñará las técnicas milenarias de conservación de alimentos. Aprende a preparar conservas caseras, escabeches y encurtidos siguiendo métodos tradicionales que han permitido preservar alimentos durante siglos.
+            </li>
+          </ol>
+
+          <img src="./assets/images/article-image-2.jpg" alt="Ingredientes tradicionales" class="w-full rounded-lg shadow-md my-8">
+
+          <p class="text-gray leading-relaxed mb-6">Además de las actividades formativas, las jornadas incluyen espacios para el networking y el intercambio de experiencias. Los coffee breaks y almuerzos están pensados para fomentar el diálogo entre profesionales, aficionados y expertos, creando una comunidad comprometida con la preservación de nuestro patrimonio gastronómico.</p>
+
+          <p class="text-gray leading-relaxed mb-6">El evento culminará con una cena de gala donde se servirá un menú degustación que recorrerá las diferentes regiones de España. Cada plato será presentado por su chef creador, quien explicará su historia, significado cultural y técnicas de elaboración. Será una experiencia sensorial única que resume todo lo aprendido durante las jornadas.</p>
+        </section>
+
+        <section class="mb-8">
+          <h2 class="text-3xl font-bold mb-6 text-dark">Información práctica</h2>
+
+          <ul class="space-y-2 text-gray mb-6">
+            <li class="flex items-start">
+              <i class="fas fa-calendar text-primary mt-1 mr-3"></i>
+              <span><strong>Fechas:</strong> 15-17 de diciembre de 2025</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-map-marker-alt text-primary mt-1 mr-3"></i>
+              <span><strong>Lugar:</strong> Centro de Congresos Gastronómico de Madrid</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-clock text-primary mt-1 mr-3"></i>
+              <span><strong>Horario:</strong> 9:00 - 19:00 horas cada día</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check text-primary mt-1 mr-3"></i>
+              <span><strong>Incluye:</strong> Material didáctico, almuerzos y coffee breaks</span>
+            </li>
+          </ul>
+
+          <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded">
+            <p class="text-blue-900">
+              <strong class="font-bold">Inscripción:</strong> Las plazas son limitadas. Reserva tu plaza antes del 1 de diciembre para acceder a descuentos por reserva anticipada.
+            </p>
+          </div>
+        </section>
+
+        <p class="text-lg text-dark font-medium text-center mt-8">Te esperamos en estas jornadas únicas donde celebraremos juntos el valor de nuestra cocina tradicional. Un encuentro para aprender, compartir y, sobre todo, disfrutar de los sabores que nos definen como cultura.</p>
+      </div>
+    </main>
+
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>

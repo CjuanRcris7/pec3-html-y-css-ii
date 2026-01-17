@@ -1,0 +1,24 @@
+/**
+ * Events page styles
+ * Custom styles extracted with @apply
+ */
+
+/* Event card component with custom class extracted using @apply */
+.event-card {
+  @apply bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-300;
+}
+
+/* Button primary - extracted with @apply */
+.btn-primary {
+  @apply bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition-all duration-200 border-none cursor-pointer;
+}
+
+/* Button outline - extracted with @apply */
+.btn-outline {
+  @apply bg-transparent text-primary px-6 py-3 rounded-lg font-semibold border-2 border-primary hover:bg-primary hover:text-white transition-all duration-200 cursor-pointer;
+}
+
+/* Button large - extracted with @apply */
+.btn-large {
+  @apply px-8 py-4 text-lg rounded-lg font-bold cursor-pointer transition-all duration-200;
+}
